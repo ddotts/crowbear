@@ -32,6 +32,7 @@ export function markdown(source: string) {
     ],
     ALLOWED_ATTR: ["href", "title"],
   });
+  if (!fragment) return "";
   for (const link of fragment.querySelectorAll("a")) {
     link.target = "_blank";
     link.rel = "noopener noreferrer";

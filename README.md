@@ -10,7 +10,7 @@ bridge based on its [integration documentation](https://extensions.owlbear.rodeo
 
 ## Development
 
-Use Node.js 24 and pnpm 12.3.0 (`npm install -g pnpm@12.3.0` if needed).
+Use Node.js 24 and pnpm 12.30.1 (`npm install -g pnpm@12.30.1` if needed).
 
 ```sh
 pnpm install
